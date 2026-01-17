@@ -1,10 +1,15 @@
 import telebot
 import random
+import os
+from dotenv import load_dotenv
+
 
 # ===============================
 #  SET YOUR BOT TOKEN
 # ===============================
-BOT_TOKEN = "8515544238:AAFmrSmTP0BRrzt9rViMqmhAkataFAHkWxs"
+load_dotenv()  # Load variables from .env
+
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 bot = telebot.TeleBot(BOT_TOKEN) # Use the TeleBot machine from telebot library and it creates my telegram bot using this token   Build my bot using this key
 
